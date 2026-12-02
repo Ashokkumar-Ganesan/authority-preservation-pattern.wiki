@@ -51,24 +51,24 @@ Execution-Layer Governance
 
 ### Threats and Controls
 
-- [[02-Threat Model]]
-- [[03-Control Framework]]
+- [[02‐Threat Model]]
+- [[03‐Control Framework]]
 
 ### Operations
 
-- [[04-Monitoring & Telemetry]]
-- [[05-Alerting Framework]]
+- [[04‐Monitoring & Telemetry]]
+- [[05‐Alerting Framework]]
 
 ### Validation
 
-- [[06-Validation Framework]]
-- [[07-Incident Mapping]]
+- [[06‐Validation Framework]]
+- [[07‐Incident Mapping]]
 
 ### Governance
 
-- [[08-Risks & Dependencies]]
-- [[09-References]]
-- [[10-Change Log]]
+- [[08‐Risks & Dependencies]]
+- [[09‐References]]
+- [[10‐Change Log]]
 
 ---
 
