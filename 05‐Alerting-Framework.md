@@ -250,6 +250,6 @@ The alerting framework is considered effective when:
 
 ---
 
-**Previous:** 04-Monitoring & Telemetry
+**Previous:** [[04‐Monitoring & Telemetry]]
 
-**Next:** 06-Validation Framework
+**Next:** [[06‐Validation Framework]]
