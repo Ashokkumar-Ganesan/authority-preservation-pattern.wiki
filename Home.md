@@ -47,7 +47,7 @@ Execution-Layer Governance
 
 ### Foundation
 
-- [[01-Core Specification]]
+- [[01‐Core Specification]]
 
 ### Threats and Controls
 
