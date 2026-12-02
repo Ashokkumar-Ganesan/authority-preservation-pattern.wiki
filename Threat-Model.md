@@ -1,5 +1,3 @@
-# Threat Model
-
 ## Purpose
 
 The Authority Preservation Pattern (APP) addresses threats arising from authority degradation during delegation, transformation, recombination, and execution transitions.
