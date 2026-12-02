@@ -10,7 +10,7 @@
 
 ### Specifications
 
-- [Core Specification](Core-Specification)
+- [[Core Specification]]
 
 ### Future Pages
 
