@@ -264,6 +264,6 @@ Instead, APP focuses on a question that spans all of them:
 
 ---
 
-**Previous:** 08-Risks & Dependencies
+**Previous:** [[08‐Risks & Dependencies]]
 
-**Next:** 10-Change Log
+**Next:** [[10‐Change Log]]
