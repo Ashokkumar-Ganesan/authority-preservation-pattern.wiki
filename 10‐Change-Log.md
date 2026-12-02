@@ -158,6 +158,6 @@ Version 1.0 represents the initial canonical release of APP and serves as the ba
 
 ---
 
-**Previous:** 09-References
+**Previous:** [[09‐References]]
 
 **Next:** None
