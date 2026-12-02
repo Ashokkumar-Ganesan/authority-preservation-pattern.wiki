@@ -152,6 +152,6 @@ Preserves evidence of authority preservation.
 
 ---
 
-**Previous:** Threat Model
+**Previous:** [[02‐Threat Model]]
 
-**Next:** Monitoring & Telemetry
+**Next:** [[04‐Monitoring & Telemetry]]
