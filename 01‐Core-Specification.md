@@ -139,6 +139,6 @@ Rather than focusing on who is authorized, APP focuses on whether authority rema
 
 ---
 
-**Previous:** Home
+**Previous:** [[Home]]
 
-**Next:** Threat Model
+**Next:** [[02‐Threat Model]]
