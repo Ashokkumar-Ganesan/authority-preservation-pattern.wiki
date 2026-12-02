@@ -247,6 +247,6 @@ Potential implementation targets:
 
 ---
 
-**Previous:** 07-Incident Mapping
+**Previous:** [[07‐Incident Mapping]]
 
-**Next:** 09-References
+**Next:** [[09‐References]]
