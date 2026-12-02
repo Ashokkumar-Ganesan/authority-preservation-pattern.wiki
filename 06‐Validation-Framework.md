@@ -248,6 +248,6 @@ APP is considered valid when:
 
 ---
 
-**Previous:** 05-Alerting Framework
+**Previous:** [[05‐Alerting Framework]]
 
-**Next:** 07-Incident Mapping
+**Next:** [[07‐Incident Mapping]]
