@@ -6,6 +6,24 @@
 **Classification:** Governance & Security Architecture Pattern
 
 ---
+## Navigation
+
+### Specifications
+
+- [Core Specification](Core-Specification)
+
+### Future Pages
+
+- Threat Model
+- Control Framework
+- Monitoring & Telemetry
+- Alerting Framework
+- Validation Framework
+- Security Pattern Mapping
+- Incident Mapping
+- Risks & Dependencies
+- References
+- Change Log
 
 ## Overview
 
@@ -39,22 +57,3 @@ Boundary Stability Architecture
 Resolution Boundary
                 ↓
 Execution-Layer Governance
-
-## Navigation
-
-### Specifications
-
-- [Core Specification](Core-Specification)
-
-### Future Pages
-
-- Threat Model
-- Control Framework
-- Monitoring & Telemetry
-- Alerting Framework
-- Validation Framework
-- Security Pattern Mapping
-- Incident Mapping
-- Risks & Dependencies
-- References
-- Change Log
