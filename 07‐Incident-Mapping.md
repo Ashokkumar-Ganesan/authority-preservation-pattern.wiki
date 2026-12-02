@@ -237,6 +237,6 @@ APP appears weakest when explaining:
 
 ---
 
-**Previous:** 06-Validation Framework
+**Previous:** [[06‐Validation Framework]]
 
-**Next:** 08-Risks & Dependencies
+**Next:** [[08‐Risks & Dependencies]]
