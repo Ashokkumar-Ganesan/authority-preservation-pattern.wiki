@@ -72,7 +72,7 @@ Execution-Layer Governance
 
 ---
 
-## Current Status
+## Repository Status
 
 | Area | Status |
 |--------|--------|
