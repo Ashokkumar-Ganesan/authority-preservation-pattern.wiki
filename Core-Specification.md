@@ -1,5 +1,3 @@
-# Core Specification
-
 ## Intent
 
 Preserve the legitimacy, scope, provenance, and revocation state of authority across delegation, transformation, and execution transitions.
