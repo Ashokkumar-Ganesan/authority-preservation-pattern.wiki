@@ -146,6 +146,6 @@ These remain the responsibility of traditional security controls.
 
 ---
 
-**Previous:** Core Specification
+**Previous:** [[01‐Core Specification]]
 
-**Next:** Control Framework
+**Next:** [[03‐Control Framework]]
