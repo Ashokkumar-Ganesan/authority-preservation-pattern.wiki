@@ -251,6 +251,6 @@ Monitoring is considered effective when:
 
 ---
 
-**Previous:** 03-Control Framework
+**Previous:** [[03‐Control Framework]]
 
-**Next:** 05-Alerting Framework
+**Next:** [[05‐Alerting Framework]]
