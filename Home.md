@@ -47,28 +47,28 @@ Execution-Layer Governance
 
 ### Foundation
 
-- [[Core Specification]]
+- [[01-Core Specification]]
 
 ### Threats and Controls
 
-- [[Threat Model]]
-- [[Control Framework]]
+- [[02-Threat Model]]
+- [[03-Control Framework]]
 
 ### Operations
 
-- [[Monitoring & Telemetry]]
-- [[Alerting Framework]]
+- [[04-Monitoring & Telemetry]]
+- [[05-Alerting Framework]]
 
 ### Validation
 
-- [[Validation Framework]]
-- [[Incident Mapping]]
+- [[06-Validation Framework]]
+- [[07-Incident Mapping]]
 
 ### Governance
 
-- [[Risks & Dependencies]]
-- [[References]]
-- [[Change Log]]
+- [[08-Risks & Dependencies]]
+- [[09-References]]
+- [[10-Change Log]]
 
 ---
 
