@@ -40,7 +40,28 @@ Resolution Boundary
                 ↓
 Execution-Layer Governance
 ```
+```mermaid
+flowchart TD
 
+    EA["Exogenous Authority Source"]
+
+    EA --> APP["Authority Preservation Pattern"]
+
+    APP --> AI["Authority Integrity"]
+    APP --> II["Information Integrity"]
+    APP --> EI["Execution Integrity"]
+    APP --> GI["Governance Integrity"]
+
+    AI --> TM["Threat Model"]
+    II --> TM
+    EI --> TM
+    GI --> TM
+
+    TM --> CF["Control Framework"]
+    CF --> MT["Monitoring & Telemetry"]
+    MT --> AF["Alerting Framework"]
+    AF --> VF["Validation Framework"]
+```
 ---
 
 ## Documentation
