@@ -14,7 +14,7 @@ This repository contains supporting architecture, specifications, control models
 
 - [When AI Agents Start Delegating, Who Is Really in Control?](https://www.architectureandgovernance.com/applications-technology/when-ai-agents-start-delegating-who-is-really-in-control/)
 
-APP extends and documents the architectural concepts, models, controls, and validation artifacts associated with this body of work.
+The Authority Preservation Pattern (APP) builds upon and extends architectural concepts discussed in these publications through detailed specifications, threat models, control frameworks, validation approaches, and supporting research artifacts.
 ---
 ## What Is APP?
 
