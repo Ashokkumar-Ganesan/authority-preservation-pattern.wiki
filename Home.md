@@ -6,7 +6,16 @@
 **Classification:** Governance & Security Architecture Pattern
 
 ---
+## Published Work
 
+This repository contains supporting architecture, specifications, control models, and research artifacts related to the following published articles in *Architecture & Governance Magazine*:
+
+- [The Resolution Boundary Problem: The Missing Link Between AI Governance and Real World Execution](https://www.architectureandgovernance.com/applications-technology/the-resolution-boundary-problem-the-missing-link-between-ai-governance-and-real-world-execution/)
+
+- [When AI Agents Start Delegating, Who Is Really in Control?](https://www.architectureandgovernance.com/applications-technology/when-ai-agents-start-delegating-who-is-really-in-control/)
+
+APP extends and documents the architectural concepts, models, controls, and validation artifacts associated with this body of work.
+---
 ## What Is APP?
 
 The Authority Preservation Pattern (APP) is a governance and security architecture pattern that preserves the legitimacy, scope, provenance, and revocation state of authority across delegation, transformation, and execution transitions.
